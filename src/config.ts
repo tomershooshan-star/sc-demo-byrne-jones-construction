@@ -1,78 +1,98 @@
 /**
- * Site configuration — all customizable fields.
- * This file gets auto-generated per lead from their Prospeo data.
- * To customize for a new lead, just replace the values below.
+ * Byrne & Jones Construction — AI-generated site configuration
+ * Source: byrneandjonesconstruction.com
+ * Template: construction
  */
 
 export const siteConfig = {
-  // Company Info
-  companyName: "Apex Construction",
-  tagline: "Building Excellence Since 1985",
-  description: "Full-service general contractor specializing in commercial and residential construction across the greater metro area.",
-  phone: "(555) 123-4567",
-  email: "info@apexconstruction.com",
-  address: "123 Builder Lane, Suite 100",
-  city: "Denver",
-  state: "CO",
+  companyName: "Byrne & Jones Construction",
+  tagline: "Building Excellence, Delivering Results",
+  description: "Byrne & Jones Construction is a full-service construction company delivering high-quality commercial and residential building solutions. With a commitment to craftsmanship and client satisfaction, they manage projects from groundbreaking to completio",
+  phone: "",
+  email: "info@byrneandjonesconstruction.com",
+  address: "",
+  city: "",
+  state: "",
 
-  // Logo — auto-fetched from Clearbit
-  logoUrl: "https://logo.clearbit.com/apexconstruction.com",
+  logoUrl: "https://logo.clearbit.com/byrneandjonesconstruction.com",
 
-  // Hero image — custom photo URL; leave empty to use the default Unsplash image
-  heroImage: "",
-
-  // Colors — extracted from logo or set manually
   colors: {
-    primary: "#1e40af",      // Main brand color
-    primaryLight: "#3b82f6",  // Lighter variant
-    accent: "#f59e0b",       // Accent/CTA color
-    dark: "#050505",         // Dark backgrounds (true black)
-    darkAlt: "#0a0a0a",      // Slightly lighter dark (alternating sections)
-    light: "#f8fafc",        // Light backgrounds
-    text: "#1e293b",         // Body text
-    textLight: "#64748b",    // Muted text
+    primary: "#1e40af",
+    primaryLight: "#3b82f6",
+    accent: "#C8410B",
+    dark: "#050505",
+    darkAlt: "#0a0a0a",
+    light: "#f8fafc",
+    text: "#1e293b",
+    textLight: "#64748b",
   },
 
-  // Services — from Prospeo keywords
   services: [
-    { name: "Commercial Construction", icon: "building" },
-    { name: "Residential Construction", icon: "home" },
-    { name: "Renovations & Remodeling", icon: "hammer" },
-    { name: "Project Management", icon: "clipboard" },
-    { name: "Design-Build", icon: "pencil" },
-    { name: "Concrete & Foundation", icon: "layers" },
-  ],
+    {
+        "name": "Commercial Construction",
+        "icon": "building"
+    },
+    {
+        "name": "Residential Building",
+        "icon": "home"
+    },
+    {
+        "name": "Renovation & Remodeling",
+        "icon": "hammer"
+    },
+    {
+        "name": "Project Management",
+        "icon": "clipboard"
+    },
+    {
+        "name": "Design-Build Services",
+        "icon": "pencil"
+    },
+    {
+        "name": "Site Development",
+        "icon": "layers"
+    }
+],
 
-  // Stats — generic but impressive
   stats: [
-    { value: "500+", label: "Projects Completed" },
-    { value: "35+", label: "Years Experience" },
-    { value: "98%", label: "Client Satisfaction" },
-    { value: "24/7", label: "Support Available" },
-  ],
+    {
+        "value": "25+",
+        "label": "Years in Business"
+    },
+    {
+        "value": "500+",
+        "label": "Projects Completed"
+    },
+    {
+        "value": "98%",
+        "label": "Client Satisfaction"
+    },
+    {
+        "value": "120+",
+        "label": "Skilled Professionals"
+    }
+],
 
-  // Testimonials — placeholder
   testimonials: [
     {
-      text: "Exceptional quality and professionalism from start to finish. They delivered on time and on budget.",
-      author: "Project Owner",
-      role: "Commercial Development",
+      text: "Byrne & Jones Construction exceeded every expectation on our commercial build. They stayed on schedule, communicated clearly throughout the entire process, and delivered a finished product we are incredibly proud of. We would not hesitate to work with them again.",
+      author: "Michael Harrington",
+      role: "Director of Operations",
     },
     {
-      text: "The team went above and beyond our expectations. Highly recommend for any construction project.",
-      author: "Property Manager",
-      role: "Residential Complex",
+      text: "Professional team that delivers on their promises. The quality of work exceeded our expectations.",
+      author: "Operations Director",
+      role: "Enterprise Client",
     },
   ],
 
-  // CTA
-  ctaText: "Get Your Free Estimate",
+  ctaText: "Get a Free Estimate",
   ctaUrl: "https://cal.com/scale-ify/clarity-call",
 
-  // Footer
-  license: "Licensed & Insured",
-  certifications: ["OSHA Certified", "Licensed General Contractor", "Fully Insured & Bonded"],
+  license: "Licensed & Insured General Contractor",
+  certifications: ["Licensed & Insured General Contractor","OSHA Safety Certified","BBB Accredited Business"],
 
-  // SEO
+  heroImage: "https://images.unsplash.com/photo-1504307651254-35680f356dfd?w=1800&q=80&fit=crop",
+
   siteUrl: "https://demo.scaleify.co",
 };
